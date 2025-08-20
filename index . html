@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love for VK ❤️</title>
+  <style>
+    /* 🌈 Background Animation */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      color: white;
+      background: linear-gradient(270deg, #ff758c, #ff7eb3, #fad0c4);
+      background-size: 600% 600%;
+      animation: gradientBG 12s ease infinite;
+      overflow: hidden;
+    }
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* ✨ Glowing Header */
+    header {
+      padding: 30px;
+      font-size: 2.5em;
+      font-weight: bold;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #fff, 0 0 20px #ff4d6d; }
+      to { text-shadow: 0 0 20px #ff2e63, 0 0 30px #ff758c; }
+    }
+
+    /* ❤️ Picture */
+    img {
+      max-width: 300px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    }
+
+    /* 🎉 Section Style */
+    section {
+      margin: 20px;
+      padding: 20px;
+      background: rgba(255,255,255,0.15);
+      border-radius: 15px;
+    }
+
+    /* 🔘 Stylish Buttons */
+    input, button {
+      padding: 12px;
+      margin: 8px;
+      border-radius: 25px;
+      border: none;
+      font-size: 1em;
+    }
+    button {
+      background: #ff4d6d;
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #ff2e63;
+      transform: scale(1.1);
+    }
+
+    /* 🎉 Friend List */
+    ul li {
+      background: rgba(255,255,255,0.25);
+      margin: 5px;
+      padding: 10px;
+      border-radius: 10px;
+      list-style: none;
+      color: white;
+      font-weight: bold;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    /* ❤️ Floating Hearts */
+    .heart {
+      position: absolute;
+      bottom: 0;
+      font-size: 24px;
+      animation: float 6s linear infinite;
+      color: red;
+    }
+    @keyframes float {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-800px); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>💖 Love for VK 💖</header>
+
+  <img src="https://i.ibb.co/8N8rBdG/love-pic.jpg" alt="Love Picture">
+
+  <section>
+    <h2>New Friends</h2>
+    <p>Enter your name to join VK's friend list:</p>
+    <input type="text" id="friendName" placeholder="Your name">
+    <button onclick="addFriend()">Add Friend</button>
+    <ul id="friendList"></ul>
+  </section>
+
+  <footer>
+    <p>© 2025 Love for VK | Made with ❤️</p>
+  </footer>
+
+  <!-- ❤️ Hearts Floating -->
+  <div class="heart" style="left:20px; animation-delay: 0s;">❤️</div>
+  <div class="heart" style="left:100px; animation-delay: 2s;">💖</div>
+  <div class="heart" style="left:200px; animation-delay: 4s;">💘</div>
+  <div class="heart" style="left:300px; animation-delay: 1s;">💞</div>
+  <div class="heart" style="left:400px; animation-delay: 3s;">💕</div>
+
+  <script>
+    // Friend list logic
+    function addFriend() {
+      let name = document.getElementById("friendName").value;
+      if (name) {
+        let li = document.createElement("li");
+        li.textContent = name;
+        document.getElementById("friendList").appendChild(li);
+        document.getElementById("friendName").value = "";
+      } else {
+        alert("Please enter your name!");
+      }
+    }
+  </script>
+</body>
+</html>
